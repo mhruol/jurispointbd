@@ -13,6 +13,7 @@
   <!-- Open Graph / Facebook Sharing Meta Tags -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jurispointbd.com/">
+  <meta property="og:site_name" content="JurisPoint">
   <meta property="og:title" content="JurisPoint – Law Firm & Legal Consultancy in Bangladesh">
   <meta property="og:description" content="Professional law firm and legal consultancy providing expert corporate, litigation, family, and property law services across Dhaka & nationwide.">
   <meta property="og:image" content="https://jurispointbd.com/jurispoint-logo.jpg">
@@ -27,47 +28,61 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="jurispoint-logo.jpg" type="image/jpg">
   
-  <!-- Local Business Schema Data (JSON-LD) Optimized for Google Search -->
+  <!-- Structured Data (JSON-LD) for Google Search Site Name & Local Business -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LegalService",
-    "name": "JurisPoint",
-    "image": "https://jurispointbd.com/jurispoint-logo.jpg",
-    "logo": "https://jurispointbd.com/jurispoint-logo.jpg",
-    "description": "Professional law firm and legal consultancy in Bangladesh, providing expert corporate, civil, criminal, family law, banking, taxation, and arbitration services.",
-    "url": "https://jurispointbd.com/",
-    "email": "consultant@jurispointbd.com",
-    "telephone": "+8801739858886",
-    "address": [
-      {
-        "@type": "PostalAddress",
-        "addressLocality": "Dhaka",
-        "postalCode": "1000",
-        "streetAddress": "Hall Room No.- 01, Bar Association Bhaban, Ramna",
-        "addressCountry": "BD"
-      },
-      {
-        "@type": "PostalAddress",
-        "addressLocality": "Gaibandha",
-        "postalCode": "5700",
-        "streetAddress": "Room No.- 201, First Floor, Bar Association Bhaban",
-        "addressCountry": "BD"
-      },
-      {
-        "@type": "PostalAddress",
-        "addressLocality": "Pabna",
-        "postalCode": "6600",
-        "streetAddress": "Room No. 5, Ground Floor, Foujdari Bar Building",
-        "addressCountry": "BD"
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://jurispointbd.com/#website",
+      "url": "https://jurispointbd.com/",
+      "name": "JurisPoint",
+      "alternateName": ["JurisPointBD", "JurisPoint Law Firm"],
+      "publisher": {
+        "@id": "https://jurispointbd.com/#organization"
       }
-    ],
-    "areaServed": "Bangladesh",
-    "sameAs": [
-      "https://www.facebook.com/JurisPointBD",
-      "https://www.linkedin.com/company/jurispoint"
-    ]
-  }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "@id": "https://jurispointbd.com/#organization",
+      "name": "JurisPoint",
+      "image": "https://jurispointbd.com/jurispoint-logo.jpg",
+      "logo": "https://jurispointbd.com/jurispoint-logo.jpg",
+      "description": "Professional law firm and legal consultancy in Bangladesh, providing expert corporate, civil, criminal, family law, banking, taxation, and arbitration services.",
+      "url": "https://jurispointbd.com/",
+      "email": "consultant@jurispointbd.com",
+      "telephone": "+8801739858886",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "postalCode": "1000",
+          "streetAddress": "Hall Room No.- 01, Bar Association Bhaban, Ramna",
+          "addressCountry": "BD"
+        },
+        {
+          "@type": "PostalAddress",
+          "addressLocality": "Gaibandha",
+          "postalCode": "5700",
+          "streetAddress": "Room No.- 201, First Floor, Bar Association Bhaban",
+          "addressCountry": "BD"
+        },
+        {
+          "@type": "PostalAddress",
+          "addressLocality": "Pabna",
+          "postalCode": "6600",
+          "streetAddress": "Room No. 5, Ground Floor, Foujdari Bar Building",
+          "addressCountry": "BD"
+        }
+      ],
+      "areaServed": "Bangladesh",
+      "sameAs": [
+        "https://www.facebook.com/JurisPointBD",
+        "https://www.linkedin.com/company/jurispoint"
+      ]
+    }
+  ]
   </script>
 
   <style>
